@@ -107,7 +107,7 @@ Config file: `~/.config/op-cache/config.yaml`
 
 ```yaml
 socket_path: /tmp/op-cache.sock
-ttl_seconds: 86400      # Cache TTL (default: 24 hours)
+ttl_seconds: 604800     # Cache TTL (default: 7 days)
 max_entries: 1000       # Max cached secrets
 op_path: op             # Path to op CLI
 op_timeout_seconds: 30  # Timeout for op commands
@@ -127,7 +127,7 @@ All settings are optional - sensible defaults are used.
 
 - Secrets are cached in memory only (never written to disk)
 - Cache is per-user (Unix socket permissions)
-- TTL ensures secrets expire (default 24 hours)
+- TTL ensures secrets expire (default 7 days)
 - `op-cache clear` immediately purges all cached secrets
 - Daemon stops cleanly on `op-cache stop` or system shutdown
 

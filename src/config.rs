@@ -25,7 +25,7 @@ fn default_socket_path() -> PathBuf {
 }
 
 fn default_ttl_seconds() -> u64 {
-    86400 // 24 hours
+    604800 // 7 days
 }
 
 fn default_max_entries() -> u64 {
